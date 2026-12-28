@@ -1,0 +1,135 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>MySkill360 | Research, productivity and DevOps videos</title>
+<meta name="description" content="Practical videos on research, Excel, Canva and DevOps by Dr. I. M. Umesh.">
+<style>
+:root{--ink:#14213d;--bg:#fff;--soft:#f1f5fb;--research:#5b3fb5;--prod:#0f7b55;--trend:#c2500c;--gold:#ffc43d}
+*{box-sizing:border-box;margin:0}
+html{scroll-behavior:smooth;scroll-padding-top:70px}
+body{font:17px/1.6 "Segoe UI",system-ui,sans-serif;color:var(--ink);background:var(--bg)}
+nav{position:sticky;top:0;z-index:2;background:var(--ink);display:flex;flex-wrap:wrap;gap:4px 22px;padding:14px 6vw;align-items:center}
+nav a{color:#fff;text-decoration:none}
+nav a:hover,nav a:focus-visible{color:var(--gold)}
+nav .logo{font-weight:800;font-size:1.3rem;margin-right:auto}
+header{background:var(--ink);color:#fff;padding:60px 6vw 70px;display:flex;flex-wrap:wrap;gap:40px;align-items:center}
+header>div{flex:1 1 320px}
+h1{font-size:clamp(2rem,4.5vw,3.3rem);line-height:1.15;margin-bottom:16px}
+.btn{display:inline-block;margin-top:22px;background:var(--gold);color:#14213d;font-weight:700;padding:12px 22px;border-radius:6px;text-decoration:none}
+section{padding:56px 6vw;border-left:10px solid var(--c,var(--ink))}
+section:nth-of-type(even){background:var(--soft)}
+h2{font-size:2rem;color:var(--c,var(--ink))}
+section p{max-width:68ch}
+.topics{display:flex;flex-wrap:wrap;gap:10px;margin:18px 0;padding:0;list-style:none}
+.topics li{border:2px solid var(--c);border-radius:30px;padding:3px 16px}
+.videos{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:22px;margin:20px 0}
+.videos a{color:var(--ink);text-decoration:none;font-weight:600}
+.videos img{width:100%;aspect-ratio:16/9;object-fit:cover;border-radius:8px;display:block;margin-bottom:8px}
+.cover{aspect-ratio:16/9;border-radius:8px;margin-bottom:8px;background:var(--c) center/cover;color:#fff;display:flex;align-items:center;justify-content:center;text-align:center;padding:16px;font-size:1.6rem;line-height:1.25;font-weight:800;position:relative;overflow:hidden}
+.cover img{position:absolute;inset:0;height:100%;margin:0}
+.more{color:var(--c);font-weight:700}
+footer{background:var(--ink);color:#fff;padding:26px 6vw;text-align:center}
+</style>
+</head>
+<body>
+<nav>
+  <a class="logo" href="#home">MySkill360</a>
+  <a href="#research">Research</a>
+  <a href="#productivity">Productivity</a>
+  <a href="#trends">Current trends</a>
+  <a href="#about">About me</a>
+</nav>
+
+<header id="home">
+  <div>
+    <h1>Practical skills for work and research</h1>
+    <p>Videos for researchers, technical and administrative staff, and data processing executives.</p>
+    <a class="btn" href="https://www.youtube.com/@myskill360?sub_confirmation=1" target="_blank" rel="noopener">Subscribe on YouTube</a>
+  </div>
+</header>
+
+<main>
+<section id="research" style="--c:var(--research)">
+  <h2>Research</h2>
+  <p>Guidance and tools to support researchers in their academic work.</p>
+  <ul class="topics"><li>Research insights</li><li>ResearchGate</li></ul>
+  <div class="videos" data-cat="research"></div>
+  <a class="more" href="https://www.youtube.com/@myskill360/videos" target="_blank" rel="noopener">See all videos on YouTube</a>
+</section>
+
+<section id="productivity" style="--c:var(--prod)">
+  <h2>Productivity enhancement</h2>
+  <p>Get everyday office work done faster and present it better.</p>
+  <ul class="topics"><li>Excel</li><li>Canva</li><li>Data processing</li><li>Productivity tips</li><li>Importance of skill</li></ul>
+  <div class="videos" data-cat="productivity"></div>
+  <a class="more" href="https://www.youtube.com/@myskill360/videos" target="_blank" rel="noopener">See all videos on YouTube</a>
+</section>
+
+<section id="trends" style="--c:var(--trend)">
+  <h2>Current trends</h2>
+  <p>DevOps videos to help you keep up with how software is built and delivered today.</p>
+  <ul class="topics"><li>DevOps</li></ul>
+  <div class="videos" data-cat="trends"></div>
+  <a class="more" href="https://www.youtube.com/@myskill360/videos" target="_blank" rel="noopener">See all videos on YouTube</a>
+</section>
+
+<section id="about">
+  <h2>About me</h2>
+  <p>I am Dr. I. M. Umesh, System Analyst at RV College of Engineering, Bengaluru. My research interests include software engineering, information science and data analytics.</p>
+  <p style="margin-top:14px">Through MySkill360, I share practical, skill-building content to support professional growth and workplace efficiency.</p>
+</section>
+</main>
+
+<footer>MySkill360 · myskill360.com</footer>
+
+<script>
+/* ADD YOUR VIDEOS HERE.
+   id = the part after "v=" in the YouTube link.
+   cat = "research", "productivity" or "trends".  */
+const VIDEOS = [
+  { id: "bLAXmR71Elc", cat: "research", title: "How to use ResearchGate" },
+  // { id: "PASTE_ID", cat: "productivity", title: "Your Excel video title" },
+  // { id: "PASTE_ID", cat: "trends", title: "Your DevOps video title" },
+];
+
+VIDEOS.forEach(v => {
+  const a = document.createElement("a");
+  a.href = "https://www.youtube.com/watch?v=" + v.id;
+  a.target = "_blank";
+  a.rel = "noopener";
+  const img = document.createElement("img");
+  img.src = "https://i.ytimg.com/vi/" + v.id + "/hqdefault.jpg";
+  img.alt = "";
+  a.append(img, v.title);
+  document.querySelector('[data-cat="' + v.cat + '"]').append(a);
+});
+
+/* PLAYLISTS. To show a real thumbnail, set thumb to the id of any video in that playlist. */
+const PLAYLISTS = [
+  { list: "PLiJItDs5KzE5TNRMXwcZdJk83ZTFi7s19", cat: "research", title: "Research", thumb: "" },
+  { list: "PLiJItDs5KzE4nxpoXCXj76a9Z4py89lnj", cat: "productivity", title: "Canva Made Easy", thumb: "" },
+  { list: "PLiJItDs5KzE7cMvyxaDkOs3-5m1EZm-UT", cat: "productivity", title: "Importance of Skill", thumb: "" },
+];
+
+PLAYLISTS.slice().reverse().forEach(p => {
+  const a = document.createElement("a");
+  a.href = "https://www.youtube.com/playlist?list=" + p.list;
+  a.target = "_blank";
+  a.rel = "noopener";
+  const cover = document.createElement("div");
+  cover.className = "cover";
+  cover.textContent = p.title;
+  if (p.thumb) {
+    const img = document.createElement("img");
+    img.src = "https://i.ytimg.com/vi/" + p.thumb + "/hqdefault.jpg";
+    img.alt = "";
+    cover.append(img);
+  }
+  a.append(cover, p.title + " playlist");
+  document.querySelector('[data-cat="' + p.cat + '"]').prepend(a);
+});
+</script>
+</body>
+</html>
